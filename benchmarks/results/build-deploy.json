@@ -1,0 +1,104 @@
+{
+  "machine": "Apple M1",
+  "go_version": "go version go1.27.3 darwin/arm64",
+  "rust_version": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+  "go": {
+    "frontend_build": {
+      "seconds": 0.92,
+      "ok": true,
+      "tail": ""
+    },
+    "clean_build_native": {
+      "seconds": 22.27,
+      "ok": true,
+      "tail": ""
+    },
+    "incremental_build": {
+      "seconds": 0.25,
+      "ok": true,
+      "tail": ""
+    },
+    "clean_build_linux_amd64": {
+      "seconds": 21.32,
+      "ok": true,
+      "tail": ""
+    },
+    "tests": {
+      "seconds": 3.23,
+      "ok": true,
+      "tail": ""
+    },
+    "binary_native_mb": 51.43,
+    "binary_linux_mb": 36.84,
+    "binary_linux_kind": "ELF 64-bit LSB executable, x86-64, version 1 (SYSV), statically linked, Go BuildID=Kim_dJG",
+    "public_build_mb": 0.4,
+    "bundle_linux_gz_mb": 13.38,
+    "bundle_contents": "app binary (views, migrations embedded) + public/",
+    "deploy_sim": {
+      "unpack_s": 0.142,
+      "migrate_s": 0.87,
+      "migrate_ok": true,
+      "migrate_error": "",
+      "start_to_healthy_s": 0.032,
+      "total_s": 1.04,
+      "home_status": 200
+    }
+  },
+  "rust": {
+    "frontend_build": {
+      "seconds": 0.73,
+      "ok": true,
+      "tail": ""
+    },
+    "clean_build_release": {
+      "seconds": 220.7,
+      "ok": true,
+      "tail": ""
+    },
+    "incremental_build_release": {
+      "seconds": 9.29,
+      "ok": true,
+      "tail": ""
+    },
+    "incremental_build_debug": {
+      "seconds": 3.62,
+      "ok": true,
+      "tail": ""
+    },
+    "clean_build_linux_amd64": {
+      "seconds": 178.09,
+      "ok": true,
+      "tail": ""
+    },
+    "tests": {
+      "seconds": 9.54,
+      "ok": true,
+      "tail": ""
+    },
+    "binary_native_mb": 52.38,
+    "binary_linux_mb": 42.69,
+    "binary_linux_kind": "ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /",
+    "public_build_mb": 0.39,
+    "bundle_linux_gz_mb": 17.2,
+    "bundle_contents": "rust-blog binary (migrations embedded) + public/ + resources/views/",
+    "deploy_sim": {
+      "unpack_s": 0.307,
+      "migrate_s": 0.79,
+      "migrate_ok": true,
+      "migrate_error": "",
+      "start_to_healthy_s": 0.028,
+      "total_s": 1.124,
+      "home_status": 200
+    },
+    "release_build_shared_cache": {
+      "seconds": 0.65,
+      "ok": true,
+      "tail": ""
+    },
+    "clean_build_debug": {
+      "seconds": 85.44,
+      "ok": true,
+      "tail": ""
+    }
+  }
+}

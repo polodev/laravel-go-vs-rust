@@ -1,0 +1,32 @@
+{{template "layout" .}}
+
+{{define "content"}}
+{{with .Post}}
+<article class="mx-auto max-w-3xl px-6 pt-16">
+    <a href="{{route "home"}}" class="text-sm font-medium text-stone-500 transition hover:text-stone-900">&larr; All articles</a>
+
+    <header class="mt-8 border-b border-stone-200 pb-10">
+        <div class="flex items-center gap-3 text-sm font-medium text-stone-500">
+            <time datetime="{{date "2006-01-02" .PublishedAt}}">{{date "January 2, 2006" .PublishedAt}}</time>
+            <span class="size-1 rounded-full bg-stone-300"></span>
+            <span>{{readingTime .Body}} min read</span>
+        </div>
+        <h1 class="mt-4 font-serif text-5xl leading-tight text-stone-900 sm:text-6xl">{{.Title}}</h1>
+        {{with .Excerpt}}<p class="mt-5 text-xl leading-relaxed text-stone-600">{{.}}</p>{{end}}
+        {{with .User}}
+            <div class="mt-8 flex items-center gap-3">
+                <span class="grid size-10 place-items-center rounded-full bg-amber-100 font-semibold text-amber-800">{{slice .Name 0 1}}</span>
+                <div>
+                    <p class="text-sm font-semibold text-stone-900">{{.Name}}</p>
+                    <p class="text-xs text-stone-500">Author</p>
+                </div>
+            </div>
+        {{end}}
+    </header>
+
+    <div class="mt-10 space-y-6 text-lg leading-8 text-stone-700">
+        {{range paragraphs .Body}}<p>{{.}}</p>{{end}}
+    </div>
+</article>
+{{end}}
+{{end}}

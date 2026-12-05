@@ -1,0 +1,22 @@
+{
+  "post page (light)": {
+    "go": 3915,
+    "rust": 3877
+  },
+  "1,000 posts/page": {
+    "go": 1462301,
+    "rust": 1479652
+  },
+  "5,000 posts/page": {
+    "go": 7298193,
+    "rust": 7384473
+  },
+  "10,000 posts/page": {
+    "go": 14597647,
+    "rust": 14769955
+  },
+  "5,000 posts, last page (offset 945k)": {
+    "go": 7264856,
+    "rust": 7350936
+  }
+}

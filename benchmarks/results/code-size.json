@@ -1,0 +1,30 @@
+{
+  "Routes, handlers, middleware, policies": {
+    "go": 328,
+    "rust": 247
+  },
+  "Models and factories": {
+    "go": 84,
+    "rust": 108
+  },
+  "Migrations (blog tables)": {
+    "go": 39,
+    "rust": 33
+  },
+  "Seeders (admin + 1M posts)": {
+    "go": 155,
+    "rust": 178
+  },
+  "Public views (server-rendered HTML)": {
+    "go": 120,
+    "rust": 120
+  },
+  "Admin UI (React + Inertia)": {
+    "go": 510,
+    "rust": 510
+  },
+  "Feature tests": {
+    "go": 97,
+    "rust": 139
+  }
+}

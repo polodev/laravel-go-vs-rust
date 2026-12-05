@@ -1,0 +1,14 @@
+.DS_Store
+
+# Dependencies and build output
+node_modules/
+target/
+/go-blog/app
+/benchmarks/.work/
+
+# Secrets and local databases
+.env
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+__pycache__/

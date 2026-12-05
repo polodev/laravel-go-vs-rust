@@ -1,0 +1,41 @@
+go 1 500 complete 0 failed 0 rps None p50 None p99 None rss None cpu None ['apr_socket_connect(): Operation already in progress (37)'] request failed!
+Send request failed!
+Send request failed!
+Send request failed!
+Total of 156 requests completed
+
+Test aborted after 10 failures
+
+apr_socket_connect(): Operation already in progress (37)
+go 1 1000 complete 57246 failed 372 rps 4770.35 p50 184 p99 588 rss 156.2 cpu 285.9 [] 
+go 1 2000 complete 56445 failed 0 rps 4703.65 p50 371 p99 1154 rss 271.0 cpu 304.0 [] 
+go 2 500 complete 0 failed 0 rps None p50 None p99 None rss None cpu None ['apr_socket_connect(): Operation already in progress (37)'] oftware Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+Total of 68 requests completed
+
+Test aborted after 10 failures
+
+apr_socket_connect(): Operation already in progress (37)
+go 2 1000 complete 0 failed 0 rps None p50 None p99 None rss None cpu None ['apr_socket_connect(): Operation already in progress (37)'] ftware Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+Total of 212 requests completed
+
+Test aborted after 10 failures
+
+apr_socket_connect(): Operation already in progress (37)
+go 2 2000 complete 0 failed 0 rps None p50 None p99 None rss None cpu None ['apr_socket_connect(): Operation already in progress (37)'] Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient)
+Total of 7 requests completed
+
+Test aborted after 10 failures
+
+apr_socket_connect(): Operation already in progress (37)
+rust 1 500 complete 47482 failed 0 rps 3956.8 p50 101 p99 526 rss 136.2 cpu 152.8 [] 
+rust 1 1000 complete 60084 failed 0 rps 5006.98 p50 196 p99 265 rss 176.4 cpu 198.0 [] 
+rust 1 2000 complete 57496 failed 0 rps 4791.32 p50 407 p99 522 rss 247.3 cpu 194.9 [] 
+rust 2 500 complete 58780 failed 0 rps 4898.33 p50 99 p99 139 rss 119.8 cpu 189.9 [] 
+rust 2 1000 complete 58919 failed 0 rps 4909.89 p50 199 p99 273 rss 179.3 cpu 200.5 [] 
+rust 2 2000 complete 59193 failed 0 rps 4932.67 p50 396 p99 528 rss 256.8 cpu 205.4 [] 

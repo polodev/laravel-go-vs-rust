@@ -1,0 +1,15 @@
+{{if gt .LastPage 1}}
+    <nav class="flex items-center justify-between gap-4 text-sm" aria-label="Pagination">
+        {{with .PreviousPageURL}}
+            <a href="{{.}}" class="rounded-full border border-stone-300 bg-white px-4 py-2 font-medium text-stone-700 transition hover:border-stone-900">&larr; Newer</a>
+        {{else}}
+            <span class="rounded-full border border-stone-200 px-4 py-2 text-stone-300">&larr; Newer</span>
+        {{end}}
+        <span class="text-stone-500">Page {{.CurrentPage}} of {{.LastPage}}</span>
+        {{with .NextPageURL}}
+            <a href="{{.}}" class="rounded-full border border-stone-300 bg-white px-4 py-2 font-medium text-stone-700 transition hover:border-stone-900">Older &rarr;</a>
+        {{else}}
+            <span class="rounded-full border border-stone-200 px-4 py-2 text-stone-300">Older &rarr;</span>
+        {{end}}
+    </nav>
+{{end}}

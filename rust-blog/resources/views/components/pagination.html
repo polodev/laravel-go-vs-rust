@@ -1,0 +1,17 @@
+{% macro pagination(paginator) %}
+    {% if paginator.last_page > 1 %}
+        <nav class="flex items-center justify-between gap-4 text-sm" aria-label="Pagination">
+            {% if paginator.prev_page_url %}
+                <a href="{{ paginator.prev_page_url }}" class="rounded-full border border-stone-300 bg-white px-4 py-2 font-medium text-stone-700 transition hover:border-stone-900">&larr; Newer</a>
+            {% else %}
+                <span class="rounded-full border border-stone-200 px-4 py-2 text-stone-300">&larr; Newer</span>
+            {% endif %}
+            <span class="text-stone-500">Page {{ paginator.current_page }} of {{ paginator.last_page }}</span>
+            {% if paginator.next_page_url %}
+                <a href="{{ paginator.next_page_url }}" class="rounded-full border border-stone-300 bg-white px-4 py-2 font-medium text-stone-700 transition hover:border-stone-900">Older &rarr;</a>
+            {% else %}
+                <span class="rounded-full border border-stone-200 px-4 py-2 text-stone-300">Older &rarr;</span>
+            {% endif %}
+        </nav>
+    {% endif %}
+{% endmacro %}

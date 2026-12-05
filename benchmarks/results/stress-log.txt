@@ -1,0 +1,61 @@
+[go] post page (light)                      c=1     rps=2258.49 p50=0 p99=1 err=0.0 rss=43.0MB cpu=98.6% 
+[go] post page (light)                      c=10    rps=4188.99 p50=1 p99=34 err=0.0 rss=49.0MB cpu=286.5% 
+[go] post page (light)                      c=100   rps=4933.54 p50=17 p99=67 err=0.0 rss=58.9MB cpu=290.5% 
+[go] post page (light)                      c=250   rps=3207.56 p50=63 p99=271 err=0.0 rss=76.8MB cpu=230.4% 
+[go] post page (light)                      c=500   rps=None p50=None p99=None err=0.0 rss=NoneMB cpu=None% errors > 5%
+[go] 1,000 posts/page                       c=1     rps=23.26 p50=42 p99=60 err=0.0 rss=50.8MB cpu=109.7% 
+[go] 1,000 posts/page                       c=10    rps=51.33 p50=184 p99=369 err=0.0 rss=150.9MB cpu=511.9% 
+[go] 1,000 posts/page                       c=50    rps=49.1 p50=904 p99=2292 err=0.0 rss=232.7MB cpu=503.7% 
+[go] 1,000 posts/page                       c=100   rps=57.48 p50=1471 p99=3742 err=0.0 rss=372.3MB cpu=597.8% 
+[go] 1,000 posts/page                       c=200   rps=51.74 p50=2986 p99=7002 err=0.0 rss=655.7MB cpu=595.5% 
+[go] 1,000 posts/page                       c=400   rps=39.37 p50=6207 p99=11648 err=0.0 rss=1107.3MB cpu=575.8% 
+[go] 5,000 posts/page                       c=1     rps=9.03 p50=111 p99=116 err=0.0 rss=85.1MB cpu=111.1% 
+[go] 5,000 posts/page                       c=5     rps=26.35 p50=185 p99=279 err=0.0 rss=231.1MB cpu=490.2% 
+[go] 5,000 posts/page                       c=10    rps=22.06 p50=416 p99=871 err=0.0 rss=425.2MB cpu=527.0% 
+[go] 5,000 posts/page                       c=25    rps=27.77 p50=838 p99=1455 err=0.0 rss=517.9MB cpu=659.3% 
+[go] 5,000 posts/page                       c=50    rps=26.05 p50=1566 p99=3678 err=0.0 rss=758.0MB cpu=648.2% 
+[go] 5,000 posts/page                       c=100   rps=20.93 p50=3246 p99=8335 err=0.0 rss=1388.0MB cpu=567.1% 
+[go] 5,000 posts/page                       c=200   rps=9.33 p50=6691 p99=11529 err=0.0 rss=1943.3MB cpu=424.3% 
+[go] 10,000 posts/page                      c=1     rps=4.11 p50=218 p99=637 err=0.0 rss=131.0MB cpu=100.6% 
+[go] 10,000 posts/page                      c=5     rps=12.68 p50=368 p99=536 err=0.0 rss=430.5MB cpu=461.9% 
+[go] 10,000 posts/page                      c=10    rps=14.16 p50=691 p99=897 err=0.0 rss=706.6MB cpu=598.5% 
+[go] 10,000 posts/page                      c=25    rps=14.15 p50=1607 p99=2687 err=0.0 rss=986.8MB cpu=606.6% 
+[go] 10,000 posts/page                      c=50    rps=10.83 p50=3460 p99=8080 err=0.0 rss=1332.2MB cpu=515.4% 
+[go] 10,000 posts/page                      c=100   rps=9.88 p50=5575 p99=11372 err=0.0 rss=2328.4MB cpu=531.9% 
+[go] 5,000 posts, last page (offset 945k)   c=1     rps=5.35 p50=184 p99=250 err=0.0 rss=85.3MB cpu=104.6% 
+[go] 5,000 posts, last page (offset 945k)   c=5     rps=15.64 p50=303 p99=418 err=0.0 rss=206.9MB cpu=484.2% 
+[go] 5,000 posts, last page (offset 945k)   c=10    rps=12.78 p50=694 p99=1287 err=0.0 rss=374.5MB cpu=508.5% 
+[go] 5,000 posts, last page (offset 945k)   c=25    rps=16.28 p50=1328 p99=2500 err=0.0 rss=435.1MB cpu=644.2% 
+[go] 5,000 posts, last page (offset 945k)   c=50    rps=15.58 p50=2421 p99=5875 err=0.0 rss=774.9MB cpu=651.3% 
+[rust] post page (light)                      c=1     rps=2643.98 p50=0 p99=0 err=0.0 rss=31.9MB cpu=62.5% 
+[rust] post page (light)                      c=10    rps=5058.92 p50=0 p99=23 err=0.0 rss=43.3MB cpu=143.5% 
+[rust] post page (light)                      c=100   rps=4359.93 p50=20 p99=80 err=0.0 rss=73.1MB cpu=173.5% 
+[rust] post page (light)                      c=250   rps=4585.19 p50=50 p99=120 err=0.0 rss=98.6MB cpu=179.0% 
+[rust] post page (light)                      c=500   rps=4915.24 p50=99 p99=139 err=0.0 rss=117.1MB cpu=183.6% 
+[rust] post page (light)                      c=1000  rps=4986.3 p50=196 p99=266 err=0.0 rss=175.8MB cpu=194.1% 
+[rust] post page (light)                      c=2000  rps=4902.08 p50=399 p99=520 err=0.0 rss=250.3MB cpu=193.0% 
+[rust] 1,000 posts/page                       c=1     rps=39.41 p50=25 p99=29 err=0.0 rss=82.0MB cpu=100.6% 
+[rust] 1,000 posts/page                       c=10    rps=88.58 p50=106 p99=250 err=0.0 rss=244.8MB cpu=656.3% 
+[rust] 1,000 posts/page                       c=50    rps=83.31 p50=567 p99=778 err=0.0 rss=450.5MB cpu=672.9% 
+[rust] 1,000 posts/page                       c=100   rps=73.89 p50=1242 p99=1747 err=0.0 rss=657.1MB cpu=629.9% 
+[rust] 1,000 posts/page                       c=200   rps=64.56 p50=2906 p99=3184 err=0.0 rss=1146.4MB cpu=622.0% 
+[rust] 1,000 posts/page                       c=400   rps=42.5 p50=6122 p99=7256 err=0.0 rss=2051.8MB cpu=593.1% 
+[rust] 5,000 posts/page                       c=1     rps=15.31 p50=65 p99=74 err=0.0 rss=177.2MB cpu=105.0% 
+[rust] 5,000 posts/page                       c=5     rps=31.49 p50=159 p99=285 err=0.0 rss=401.1MB cpu=457.9% 
+[rust] 5,000 posts/page                       c=10    rps=24.77 p50=392 p99=634 err=0.0 rss=545.4MB cpu=568.5% 
+[rust] 5,000 posts/page                       c=25    rps=23.29 p50=985 p99=1458 err=0.0 rss=862.2MB cpu=616.9% 
+[rust] 5,000 posts/page                       c=50    rps=16.3 p50=2568 p99=5388 err=0.0 rss=1527.2MB cpu=372.9% 
+[rust] 5,000 posts/page                       c=100   rps=19.41 p50=3885 p99=4872 err=0.0 rss=2522.5MB cpu=564.8% 
+[rust] 5,000 posts/page                       c=200   rps=4.74 p50=10880 p99=12388 err=0.0 rss=3440.4MB cpu=399.9% 
+[rust] 10,000 posts/page                      c=1     rps=6.94 p50=123 p99=796 err=0.0 rss=243.7MB cpu=92.8% 
+[rust] 10,000 posts/page                      c=5     rps=15.98 p50=301 p99=455 err=0.0 rss=605.8MB cpu=419.8% 
+[rust] 10,000 posts/page                      c=10    rps=12.81 p50=727 p99=1048 err=0.0 rss=831.9MB cpu=542.2% 
+[rust] 10,000 posts/page                      c=25    rps=12.7 p50=1734 p99=2854 err=0.0 rss=1225.9MB cpu=602.9% 
+[rust] 10,000 posts/page                      c=50    rps=12.06 p50=3465 p99=4621 err=0.0 rss=3014.7MB cpu=582.4% 
+[rust] 10,000 posts/page                      c=100   rps=7.07 p50=8688 p99=8807 err=0.0 rss=4414.1MB cpu=548.9% 
+[rust] 5,000 posts, last page (offset 945k)   c=1     rps=9.65 p50=97 p99=184 err=0.0 rss=160.9MB cpu=98.9% 
+[rust] 5,000 posts, last page (offset 945k)   c=5     rps=23.73 p50=202 p99=299 err=0.0 rss=378.4MB cpu=460.3% 
+[rust] 5,000 posts, last page (offset 945k)   c=10    rps=22.92 p50=420 p99=619 err=0.0 rss=513.0MB cpu=694.0% 
+[rust] 5,000 posts, last page (offset 945k)   c=25    rps=19.58 p50=1177 p99=2065 err=0.0 rss=893.8MB cpu=527.0% 
+[rust] 5,000 posts, last page (offset 945k)   c=50    rps=19.23 p50=2286 p99=3286 err=0.0 rss=1549.5MB cpu=567.5% 
+[exited with code 1]
